@@ -4,3 +4,24 @@ __pycache__/
 *.db
 .env
 data/
+
+# VS Code settings
+.vscode/
+
+# Chrome debug profile — never commit this
+C:/chrome-debug/
+
+# Streamlit cache
+.streamlit/
+
+# Python egg info
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Playwright browser downloads
+playwright-browsers/
